@@ -47,6 +47,19 @@ nav a:hover {
   color: var(--blue);
 }
 
+nav a:focus-visible,
+.button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f3b61f;
+  outline-offset: 3px;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
 .hero {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -57,6 +70,8 @@ nav a:hover {
 
 .hero img {
   width: 260px;
+  max-width: 100%;
+  height: auto;
   border-radius: 14px;
 }
 
@@ -109,6 +124,16 @@ h1, h2, h3 {
   margin-top: 0;
 }
 
+.news-cover {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin-top: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
 .alumni-table {
   width: 100%;
   border-collapse: collapse;
@@ -139,6 +164,10 @@ footer {
 @media (max-width: 700px) {
   .hero {
     grid-template-columns: 1fr;
+  }
+
+  .hero img {
+    width: 220px;
   }
 
   nav {
