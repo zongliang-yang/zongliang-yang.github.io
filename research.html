@@ -1,19 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research vision and scientific contributions of Zong-Liang Yang: land–atmosphere interactions, community models, data assimilation, hydrology, predictability, AI, and mentoring.">
   <title>Research - Dr. Zong-Liang Yang</title>
+  <!-- Fallback layout for standalone preview; the site's existing stylesheet can override it. -->
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; color: #222; background: #fff; font-family: Georgia, "Times New Roman", serif; font-size: 16px; line-height: 1.55; }
+    header { border-bottom: 1px solid #dedede; }
+    .navbar { max-width: 1100px; margin: 0 auto; padding: 18px 30px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+    .brand { font-size: 1.15rem; font-weight: bold; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a[aria-current="page"] { font-weight: bold; text-decoration: underline; text-underline-offset: 4px; }
+    .container { max-width: 1100px; margin: 30px auto; padding: 0 30px 36px; }
+    a { color: #175586; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #175586; outline-offset: 3px; }
+    h1, h2, h3 { line-height: 1.3; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 1.7em; }
+    h3 { margin-top: 1.8em; }
+    p { margin: 0.65em 0 0.95em; }
+    .research-section { margin-bottom: 1.6rem; }
+    .selected-publications { font-size: 0.94em; }
+    @media (max-width: 650px) {
+      .navbar, .container { padding-left: 18px; padding-right: 18px; }
+      .navbar { justify-content: flex-start; }
+      .nav-links { gap: 6px 13px; }
+    }
+  </style>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="container">
-    <nav aria-label="Primary navigation">
-      <strong>Zong-Liang Yang (杨宗良)</strong>
-      <div>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="brand">Zong-Liang Yang (杨宗良)</div>
+      <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="research.html" aria-current="page">Research</a>
+        <a href="research.html" class="active" aria-current="page">Research</a>
         <a href="projects.html">Projects</a>
         <a href="group.html">Group</a>
         <a href="publications.html">Publications</a>
@@ -21,155 +48,156 @@
         <a href="cv.html">CV</a>
       </div>
     </nav>
-  </div>
-</header>
-
-<main class="container">
-<h1>Research</h1>
- 
-<h2>Research Vision</h2>
-
-My research seeks to advance fundamental understanding of the terrestrial Earth system, translate that understanding into community modeling and predictive capabilities, and extend those capabilities to address societal challenges while training the next generation of Earth system scientists.
-<h2>Scientific Contributions</h2>
-Over the past three decades, my research has evolved from understanding and modeling fundamental land surface processes to developing community Earth system models, integrating Earth observations and data assimilation, investigating hydroclimate predictability and environmental extremes, and advancing science-based solutions to water security and climate resilience.
-
-A central theme throughout my career has been understanding how the land surface interacts with the atmosphere and how these interactions influence weather, climate, hydrology, ecosystems, and human society across spatial and temporal scales.
-
-<h3>1. Foundational Understanding of Land–Atmosphere Interactions</h3>
-
-My early research focused on understanding and representing the physical processes governing exchanges of water, energy, and momentum between the land surface and the atmosphere, particularly snow, soil moisture, vegetation, and surface hydrology.
-
-Through my participation in the international Project for Intercomparison of Land-Surface Parameterization Schemes (PILPS), I contributed to the development, evaluation, and intercomparison of land surface models. These studies helped identify fundamental uncertainties in representing terrestrial processes and established a foundation for subsequent improvements in weather, climate, and Earth system models.
-
-My research has continued to explore the roles of snow, frozen soils, groundwater, vegetation dynamics, plant hydraulics, and land–atmosphere feedbacks in regulating the terrestrial water, energy, and carbon cycles.
-
-<h3>2. Development of Community Land and Earth System Models</h3>
-
-A major component of my career has been the development and advancement of community land surface models, including the Biosphere–Atmosphere Transfer Scheme (BATS), the Common Land Model, the Community Land Model (CLM), and the Noah land surface model with multiparameterization options (Noah-MP).
-
-Together with my former postdoctoral researcher Guo-Yue Niu and other collaborators, I initiated the development of Noah-MP to provide a flexible, process-based framework for representing alternative physical parameterizations and quantifying model structural uncertainty.
-
-Noah-MP has since evolved into an internationally used community modeling system supporting research and applications in numerical weather prediction, regional and global climate modeling, hydrology, agriculture, ecosystem science, and environmental prediction.
-
-Our subsequent research has expanded its capabilities through improved representations of snow and frozen soils, groundwater, vegetation dynamics, carbon and nitrogen cycling, plant hydraulics, and canopy processes. The release of Noah-MP version 5.0 in 2023 marked another important step in its development as a modern, extensible community modeling framework.
-
-I view community model development as a collaborative and sustained scientific enterprise that enables researchers worldwide to investigate new scientific questions and develop applications well beyond those originally envisioned.
-
-<h3>3. Integrating Earth Observations, Land Data Assimilation, and Climate Predictability</h3>
-
-A major direction of my research is to integrate Earth observations with physically based models to improve our understanding and prediction of the terrestrial water, energy, and carbon cycles. Together with my students, postdoctoral researchers, and collaborators, I have advanced a multi-sensor, multi-platform, multi-scale, and multivariate approach to global land data assimilation, integrating complementary optical, microwave, and gravimetric satellite observations to constrain snow, soil moisture, groundwater, and terrestrial water storage.
-
-A distinctive feature of our approach is the integration of the Community Land Model (CLM) with NCAR's Data Assimilation Research Testbed (DART), drawing on NCAR's 80-member atmospheric ensemble reanalysis to represent meteorological forcing uncertainty. Rather than independently perturbing atmospheric variables, this approach better preserves the dynamical and thermodynamical relationships among precipitation, temperature, radiation, winds, humidity, and atmospheric pressure.
-
-Our research extends beyond the reconstruction of historical land conditions. By using satellite-constrained land states to initialize coupled land–atmosphere simulations within the Community Earth System Model (CESM), we have demonstrated improvements in seasonal temperature prediction and the simulation of Asian monsoon anomalies (Lin et al., 2016, 2020). We are extending this line of research toward fully coupled atmosphere–ocean–land prediction systems, with particular emphasis on environmental memory and subseasonal-to-seasonal predictability.
-
-We have also demonstrated the value of multi-sensor land data assimilation for global river discharge estimation through integration with the RAPID river routing model (Wu et al., 2022). More recently, our vertically resolved soil moisture reanalysis has provided new insights into uncertainties in satellite soil moisture validation arising from mismatches between satellite sensing depths and ground measurements (Liang et al., 2027, published online in 2026).
-
-Collectively, these studies establish a two-way relationship between Earth observations and Earth system models, advancing both our understanding of fundamental physical processes and our ability to predict climate and water resources.
-
-<h3>4. Hydrologic Modeling, River Systems, and the Terrestrial Water Cycle</h3>
-
-My research has progressively expanded from land surface hydrology to the representation of river networks, streamflow, groundwater, floodplains, ecosystems, and human influences on the terrestrial water cycle.
-
-Working with students and collaborators, we have developed approaches that integrate physically based land surface models with river routing systems, geographic information, satellite observations, and hydrologic data assimilation.
-
-Our research has contributed to advances in distributed flood modeling, large-scale river discharge estimation, high-resolution river network representation, and the integration of land surface and river hydrologic processes. These efforts have helped connect atmospheric and terrestrial modeling with water resources science and management.
-
-Related research on ecohydrology, evapotranspiration, plant water stress, groundwater–surface water interactions, and vegetation–climate feedbacks further contributes to our understanding of the interconnected terrestrial water, energy, and carbon cycles.
-
-<h3>5. Environmental Memory, Hydroclimate Predictability, and Extreme Events</h3>
-
-An increasingly important focus of my research is understanding how environmental memory provides sources of predictability beyond conventional weather forecasting timescales.
-
-Slowly evolving components of the Earth system—including soil moisture, snowpack, groundwater, vegetation, and ocean conditions—can influence subsequent atmospheric circulation, surface temperature, precipitation, and the occurrence and persistence of extreme events.
-
-Our research seeks to identify these sources of predictability, understand their underlying physical mechanisms, quantify their relative contributions across regions and seasons, and translate this understanding into improved subseasonal-to-seasonal and longer-term predictions.
-
-Recent research has examined extreme heat, drought, urban precipitation, tropical cyclones, freezing rain, and compound and cascading environmental hazards. This work increasingly integrates high-resolution modeling, Earth observations, statistical analysis, and artificial intelligence.
-
-Recent examples include our studies of divergent urban storm responses to land use and urbanization, changes in post-landfall tropical cyclone decay, and the changing characteristics of freezing rain across the United States.
-
-<h3>6. Artificial Intelligence and Next-Generation Earth System Prediction</h3>
-
-I view artificial intelligence and machine learning as opportunities to advance rather than replace fundamental Earth system science.
-
-Our research seeks to integrate physical understanding, process-based models, Earth observations, and modern AI methods to improve Earth system prediction, quantify uncertainty, discover previously unresolved relationships, and accelerate scientific discovery.
-
-Current directions include hybrid physics–AI modeling, machine learning-assisted land surface models, high-resolution climate downscaling, prediction of extreme heat at subseasonal lead times, and the development of integrated environmental prediction frameworks.
-
-An overarching scientific challenge is to develop AI-enabled Earth system models that are physically credible, interpretable, transferable across regions and climatic regimes, and useful for real-world decision-making.
-
-<h3>7. Translating Earth System Science into Societal Benefits</h3>
-
-Understanding the Earth system is an essential scientific objective, but translating that understanding into societal benefits is equally important.
-
-My research increasingly connects fundamental Earth system science with water security, urban climate resilience, agriculture, ecosystem sustainability, coastal hazards, energy infrastructure, and public health.
-
-Through partnerships with governmental agencies, water resource managers, local communities, and interdisciplinary research teams, we seek to co-produce scientifically credible and practically useful information.
-
-Recent examples include collaborations with the City of Austin and the Texas Water Development Board, as well as our NASA-supported research on developing AI-enabled, end-to-end water resilience capabilities for Texas.
-
-These projects connect scientific discovery with stakeholder needs, emphasizing engagement, usable information, decision support, and sustained partnerships.
-
-<h3>8. Education, Mentoring, and Scientific Leadership</h3>
-
-Education and mentoring are integral components of my research philosophy.
-
-Throughout my career, I have had the privilege of working with graduate and undergraduate students, postdoctoral researchers, visiting scientists, and early-career faculty from diverse scientific and cultural backgrounds.
-
-My mentoring emphasizes fundamental scientific understanding, intellectual curiosity, independent and critical thinking, interdisciplinary collaboration, scientific integrity, and the ability to communicate research effectively.
-
-Many former members of my research group have established independent and internationally recognized research programs at universities, national laboratories, government agencies, and other research institutions. Their contributions now extend across hydrology, atmospheric science, Earth system modeling, remote sensing, ecosystem science, artificial intelligence, and water resources.
-
-I consider their scientific independence, professional growth, and subsequent contributions to society among the most meaningful outcomes of my career.
-
-<h3>9. Community Engagement and Service</h3>
-
-My commitment to science also includes contributing to the development of broader scientific communities through professional societies, editorial activities, scientific advisory roles, workshops, collaborative research initiatives, and community model development.
-
-I have served as a University Corporation for Atmospheric Research (UCAR) Member Representative for The University of Texas at Austin since 2001 and have participated in scientific leadership, advisory, and community-building activities involving universities, national laboratories, and federal agencies.
-
-These activities reflect my belief that major scientific advances increasingly require sustained collaboration across disciplines, institutions, generations, and national boundaries.
-
-<h2>Looking Ahead</h2>
-
-The emerging challenges of climate change, water security, environmental extremes, and societal resilience require a new generation of integrated Earth system science.
-
-Building on my previous research, I seek to advance a unified framework connecting physical understanding, community modeling, Earth observations, data assimilation, artificial intelligence, environmental predictability, and stakeholder engagement.
-
-My long-term goal remains to understand how the terrestrial Earth system functions, improve our ability to predict its evolution, and translate that knowledge into meaningful benefits for society while preparing future generations of scientists to address these challenges.
-My research seeks to advance fundamental understanding of the terrestrial Earth system, translate that understanding into community modeling and predictive capabilities, and extend those capabilities to address societal challenges while training the next generation of Earth system scientists.
-<p>
-Our research seeks to understand and predict interactions among land, water, atmosphere, and human systems across timescales ranging from weather to climate. We develop and apply observations, land-surface models, Earth-system models, and artificial intelligence to improve prediction of hydrologic extremes, water resources, and environmental change.
-</p>
-
-<h2>Research Themes</h2>
-
-<ul>
-<li><strong>Land-atmosphere interactions:</strong> Understanding how soil moisture, vegetation, snow, groundwater, and surface fluxes influence weather, climate, and hydroclimate extremes.</li>
-
-<li><strong>Hydrology and water resources:</strong> Improving prediction of droughts, floods, streamflow, reservoir evaporation, and water availability.</li>
-
-<li><strong>Land surface modeling:</strong> Developing and applying models such as Noah-MP and CLM to improve representation of water, energy, carbon, vegetation, snow, and groundwater processes.</li>
-
-<li><strong>Earth system predictability:</strong> Investigating sources of predictability from subseasonal to annual timescales, with emphasis on land memory and coupled land-atmosphere processes.</li>
-
-<li><strong>Extreme events:</strong> Studying droughts, floods, heat waves, freezing rain, and compound hazards affecting communities, infrastructure, and water systems.</li>
-
-<li><strong>AI for Earth system science:</strong> Using machine learning and physics-guided AI to diagnose model errors, improve prediction, and integrate observations with process-based models.</li>
-
-<li><strong>Infrastructure resilience and climate risk:</strong> Connecting environmental prediction with energy, water, and infrastructure resilience planning.</li>
-</ul>
-
-<h2>Selected Current Directions</h2>
-
-<ul>
-<li>NASA-supported research on water resources, land modeling, and prediction.</li>
-<li>DOE GRID-AWARE research on compound hazards, Earth-system predictability, and infrastructure resilience.</li>
-<li>Texas water-resources studies involving streamflow, reservoir evaporation, drought, and hydrologic extremes.</li>
-<li>Freezing-rain and winter-weather hazards affecting infrastructure systems.</li>
-</ul>
-
-</main>
+  </header>
+
+  <main class="container">
+    <h1>Research</h1>
+
+    <section aria-labelledby="research-vision">
+      <h2 id="research-vision">Research Vision</h2>
+      <p><strong>My research seeks to advance fundamental understanding of the terrestrial Earth system, translate that understanding into community modeling and predictive capabilities, and extend those capabilities to address societal challenges while training the next generation of Earth system scientists.</strong></p>
+    </section>
+
+    <section aria-labelledby="contributions">
+      <h2 id="contributions">Scientific Contributions</h2>
+      <p>Over the past three decades, my research has evolved from understanding and modeling fundamental land surface processes to developing community Earth system models, integrating Earth observations and data assimilation, investigating hydroclimate predictability and environmental extremes, and advancing science-based solutions to water security and climate resilience.</p>
+      <p>A central theme throughout my career has been understanding how the land surface interacts with the atmosphere and how these interactions influence weather, climate, hydrology, ecosystems, and human society across spatial and temporal scales.</p>
+
+
+      <section class="research-section" aria-labelledby="land-atmosphere">
+        <h3 id="land-atmosphere">1. Foundational Understanding of Land–Atmosphere Interactions</h3>
+        <p>My early research focused on understanding and representing the physical processes governing exchanges of water, energy, and momentum between the land surface and the atmosphere, particularly snow, soil moisture, vegetation, and surface hydrology.</p>
+        <p>Through my participation in the international Project for Intercomparison of Land-Surface Parameterization Schemes (PILPS), I contributed to the development, evaluation, and intercomparison of land surface models. These studies helped identify fundamental uncertainties in representing terrestrial processes and established a foundation for subsequent improvements in weather, climate, and Earth system models.</p>
+        <p>My research has continued to explore the roles of snow, frozen soils, groundwater, runoff generation, vegetation dynamics, plant hydraulics, and land–atmosphere feedbacks in regulating the terrestrial water, energy, and carbon cycles.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://researchers.mq.edu.au/en/publications/the-project-for-intercomparison-of-land-surface-parameterisation-/" title="The Project for Intercomparison of Land-Surface Parameterization Schemes (PILPS)">Henderson-Sellers et al. (1993, BAMS)</a>;
+          <a href="https://doi.org/10.1029/95JD01076" title="Spin-up processes in land surface models">Yang et al. (1995, JGR)</a>;
+          <a href="https://climate.envsci.rutgers.edu/pdf/Yang97.pdf" title="Evaluation of the BATS snow submodel using observational data">Yang et al. (1997, Journal of Climate)</a>;
+          <a href="https://doi.org/10.1029/2005JD006111" title="TOPMODEL-based runoff parameterization">Niu et al. (2005, JGR)</a>;
+          <a href="https://doi.org/10.1029/2006JD007522" title="Groundwater representation in climate models">Niu et al. (2007, JGR)</a>.
+        </p>
+      </section>
+
+      <section class="research-section" aria-labelledby="community-models">
+        <h3 id="community-models">2. Development of Community Land and Earth System Models</h3>
+        <p>A major component of my career has been the development and advancement of community land surface models, including the Biosphere–Atmosphere Transfer Scheme (BATS), the Common Land Model, the Community Land Model (CLM), and the Noah land surface model with multiparameterization options (Noah-MP).</p>
+        <p>Together with my former postdoctoral researcher Guo-Yue Niu and other collaborators, I initiated the development of Noah-MP to provide a flexible, process-based framework for representing alternative physical parameterizations and quantifying model structural uncertainty.</p>
+        <p>Noah-MP has since evolved into an internationally used community modeling system supporting research and applications in numerical weather prediction, regional and global climate modeling, hydrology, agriculture, ecosystem science, and environmental prediction.</p>
+        <p>Our subsequent research has expanded its capabilities through improved representations of snow and frozen soils, groundwater, vegetation dynamics, carbon and nitrogen cycling, plant hydraulics, and canopy processes. The release of Noah-MP version 5.0 in 2023 marked another important step in its development as a modern, extensible community modeling framework.</p>
+        <p>I view community model development as a collaborative and sustained scientific enterprise that enables researchers worldwide to investigate new scientific questions and develop applications well beyond those originally envisioned.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1175/BAMS-84-8-1013" title="The Common Land Model">Dai et al. (2003, BAMS)</a>;
+          <a href="https://doi.org/10.1029/2010JD015139" title="Noah-MP: Model description and local-scale evaluation">Niu et al. (2011, JGR)</a>;
+          <a href="https://doi.org/10.1029/2010JD015140" title="Noah-MP: Evaluation over global river basins">Yang et al. (2011, JGR)</a>;
+          <a href="https://doi.org/10.1029/2020MS002214" title="Representation of plant hydraulics in Noah-MP">Li et al. (2021, JAMES)</a>;
+          <a href="https://doi.org/10.5194/gmd-16-5131-2023" title="Modernizing Noah-MP version 5.0">He et al. (2023, GMD)</a>.
+        </p>
+        <p class="research-resource"><strong>Community model resource:</strong> <a href="https://github.com/NCAR/noahmp">Noah-MP community GitHub repository</a>.</p>
+      </section>
+
+      <section class="research-section" aria-labelledby="data-assimilation">
+        <h3 id="data-assimilation">3. Integrating Earth Observations, Land Data Assimilation, and Climate Predictability</h3>
+        <p>A major direction of my research is to integrate Earth observations with physically based models to improve our understanding and prediction of the terrestrial water, energy, and carbon cycles. Together with my students, postdoctoral researchers, and collaborators, I have advanced a multi-sensor, multi-platform, multi-scale, and multivariate approach to global land data assimilation, integrating complementary optical, microwave, and gravimetric satellite observations to constrain snow, soil moisture, groundwater, and terrestrial water storage.</p>
+        <p>A distinctive feature of our approach is the integration of the Community Land Model (CLM) with NCAR&#x27;s Data Assimilation Research Testbed (DART), drawing on NCAR&#x27;s 80-member atmospheric ensemble reanalysis to represent meteorological forcing uncertainty. Rather than independently perturbing atmospheric variables, this approach better preserves the dynamical and thermodynamical relationships among precipitation, temperature, radiation, winds, humidity, and atmospheric pressure.</p>
+        <p>Our research extends beyond the reconstruction of historical land conditions. By using satellite-constrained land states to initialize coupled land–atmosphere simulations within the Community Earth System Model (CESM), we have demonstrated improvements in seasonal temperature prediction and the simulation of Asian monsoon anomalies. These early experiments prescribed sea surface temperatures and sea ice to isolate the influence of land initialization. We are extending this line of research toward fully coupled atmosphere–ocean–land prediction systems, with particular emphasis on environmental memory and subseasonal-to-seasonal predictability.</p>
+        <p>We have also demonstrated the value of multi-sensor land data assimilation for global river discharge estimation through integration with the RAPID river routing model. More recently, our vertically resolved soil moisture reanalysis has provided new insights into uncertainties in satellite soil moisture validation arising from mismatches between satellite sensing depths and ground measurements.</p>
+        <p>Collectively, these studies establish a two-way relationship between Earth observations and Earth system models, advancing both our understanding of fundamental physical processes and our ability to predict climate and water resources.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1002/2013JD021329" title="CLM4–DART snow data assimilation framework">Zhang et al. (2014, JGR)</a>;
+          <a href="https://doi.org/10.1002/2016GL070966" title="Snow data assimilation-constrained land initialization and seasonal temperature prediction">Lin et al. (2016, GRL)</a>;
+          <a href="https://doi.org/10.1016/j.rse.2018.06.033" title="Global multi-sensor land data assimilation">Zhao and Yang (2018, RSE)</a>;
+          <a href="https://doi.org/10.1088/1748-9326/ab80ef" title="Multi-satellite snow data assimilation and Asian monsoon prediction">Lin et al. (2020, ERL)</a>;
+          <a href="https://doi.org/10.1016/j.rse.2022.113138" title="Multi-sensor assimilation for global river discharge estimation">Wu et al. (2022, RSE)</a>;
+          <a href="https://doi.org/10.1016/j.jhydrol.2026.136958" title="Impacts of depth mismatch on evaluation of satellite soil moisture products (published online December 2026)">Liang et al. (2027, Journal of Hydrology)</a>.
+        </p>
+      </section>
+
+      <section class="research-section" aria-labelledby="hydrology">
+        <h3 id="hydrology">4. Hydrologic Modeling, River Systems, and the Terrestrial Water Cycle</h3>
+        <p>My research has progressively expanded from land surface hydrology to the representation of river networks, streamflow, groundwater, floodplains, ecosystems, and human influences on the terrestrial water cycle.</p>
+        <p>Working with students and collaborators, we have developed approaches that integrate physically based land surface models with river routing systems, geographic information, satellite observations, and hydrologic data assimilation.</p>
+        <p>Our research has contributed to advances in distributed flood modeling, large-scale river discharge estimation, high-resolution river network representation, and the integration of land surface and river hydrologic processes. These efforts have helped connect atmospheric and terrestrial modeling with water resources science and management.</p>
+        <p>Related research on ecohydrology, evapotranspiration, plant water stress, groundwater–surface water interactions, and vegetation–climate feedbacks further contributes to our understanding of the interconnected terrestrial water, energy, and carbon cycles.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1016/j.jenvman.2004.11.024" title="Regional-scale flood modeling of the San Antonio River Basin">Knebl et al. (2005, Journal of Environmental Management)</a>;
+          <a href="https://doi.org/10.1175/2011JHM1345.1" title="River network routing on the NHDPlus dataset">David et al. (2011, Journal of Hydrometeorology)</a>;
+          <a href="https://doi.org/10.1016/j.envsoft.2018.05.018" title="Vector-based river routing within WRF-Hydro">Lin et al. (2018, Environmental Modelling &amp; Software)</a>;
+          <a href="https://doi.org/10.1016/j.rse.2022.113138" title="Land data assimilation and river discharge estimation">Wu et al. (2022, RSE)</a>;
+          <a href="https://doi.org/10.1029/2025WR040135" title="Spatial resolution, groundwater parameterizations, and vadose zone thickness">Mbarak and Yang (2026, WRR)</a>.
+        </p>
+      </section>
+
+      <section class="research-section" aria-labelledby="predictability-extremes">
+        <h3 id="predictability-extremes">5. Environmental Memory, Hydroclimate Predictability, and Extreme Events</h3>
+        <p>An increasingly important focus of my research is understanding how environmental memory provides sources of predictability beyond conventional weather forecasting timescales.</p>
+        <p>Slowly evolving components of the Earth system—including soil moisture, snowpack, groundwater, vegetation, and ocean conditions—can influence subsequent atmospheric circulation, surface temperature, precipitation, and the occurrence and persistence of extreme events.</p>
+        <p>Our research seeks to identify these sources of predictability, understand their underlying physical mechanisms, quantify their relative contributions across regions and seasons, and translate this understanding into improved subseasonal-to-seasonal and longer-term predictions.</p>
+        <p>Recent research has examined extreme heat, drought, urban precipitation, tropical cyclones, freezing rain, and compound and cascading environmental hazards. This work increasingly integrates high-resolution modeling, Earth observations, statistical analysis, and artificial intelligence.</p>
+        <p>Recent examples include our studies of divergent urban storm responses to convective, frontal, and tropical weather systems; changes in post-landfall tropical cyclone decay; and ongoing research on the changing characteristics of freezing rain across the United States.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1002/2016GL070966" title="Snow memory and seasonal temperature prediction">Lin et al. (2016, GRL)</a>;
+          <a href="https://doi.org/10.1088/1748-9326/ab80ef" title="Land-derived predictability of the Asian monsoon">Lin et al. (2020, ERL)</a>;
+          <a href="https://doi.org/10.1029/2022GL098952" title="Aridity-dependent land surface skin temperature biases in CMIP5/6">Wu and Yang (2022, GRL)</a>;
+          <a href="https://doi.org/10.1038/s41586-026-10479-7" title="Divergent urban storm response to convective, frontal and tropical systems">Sui et al. (2026, Nature)</a>;
+          <a href="https://doi.org/10.1038/s41467-026-77958-3" title="Divergent trends in post-landfall decay of strong and weak tropical cyclones">Hu et al. (2026, Nature Communications)</a>.
+        </p>
+      </section>
+
+      <section class="research-section" aria-labelledby="ai-prediction">
+        <h3 id="ai-prediction">6. Artificial Intelligence and Next-Generation Earth System Prediction</h3>
+        <p>I view artificial intelligence and machine learning as opportunities to advance rather than replace fundamental Earth system science.</p>
+        <p>Our research seeks to integrate physical understanding, process-based models, Earth observations, and modern AI methods to improve Earth system prediction, quantify uncertainty, discover previously unresolved relationships, and accelerate scientific discovery.</p>
+        <p>Current directions include hybrid physics–AI modeling, machine learning-assisted land surface models, high-resolution climate downscaling, prediction of extreme heat at subseasonal lead times, and the development of integrated environmental prediction frameworks.</p>
+        <p>An overarching scientific challenge is to develop AI-enabled Earth system models that are physically credible, interpretable, transferable across regions and climatic regimes, and useful for real-world decision-making.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1007/s43762-023-00096-9" title="Deep learning-based urban climate downscaling">Singh et al. (2023, Computational Urban Science)</a>;
+          <a href="https://doi.org/10.1088/3049-4753/ae7115" title="Deep learning bias correction of land surface models during drought and hurricane events">Mbarak et al. (2026, Machine Learning: Earth)</a>.
+        </p>
+        <p class="research-resource"><strong>Preprint (not peer-reviewed):</strong> <a href="https://eartharxiv.org/repository/object/8118/download/15259/">Alexander and Yang, Decoding sub-seasonal drivers of extreme heat with interpretable machine learning</a>.</p>
+      </section>
+
+      <section class="research-section" aria-labelledby="societal-benefits">
+        <h3 id="societal-benefits">7. Translating Earth System Science into Societal Benefits</h3>
+        <p>Understanding the Earth system is an essential scientific objective, but translating that understanding into societal benefits is equally important.</p>
+        <p>My research increasingly connects fundamental Earth system science with water security, urban climate resilience, agriculture, ecosystem sustainability, coastal hazards, energy infrastructure, and public health.</p>
+        <p>Through partnerships with governmental agencies, water resource managers, local communities, and interdisciplinary research teams, we seek to co-produce scientifically credible and practically useful information.</p>
+        <p>Recent examples include collaborations with the City of Austin and the Texas Water Development Board, as well as our NASA-supported research on developing AI-enabled, end-to-end water resilience capabilities for Texas.</p>
+        <p>These projects connect scientific discovery with stakeholder needs, emphasizing engagement, usable information, decision support, and sustained partnerships.</p>
+        <p class="selected-publications"><strong>Selected publications:</strong>
+          <a href="https://doi.org/10.1016/j.jenvman.2004.11.024" title="Flood modeling for Central Texas">Knebl et al. (2005, Journal of Environmental Management)</a>;
+          <a href="https://doi.org/10.1016/j.ijepes.2021.107545" title="Power system resilience to floods">Souto et al. (2022, International Journal of Electrical Power &amp; Energy Systems)</a>;
+          <a href="https://doi.org/10.1007/s43762-023-00096-9" title="High-resolution urban precipitation climatology for Austin">Singh et al. (2023, Computational Urban Science)</a>.
+        </p>
+        <p class="research-resource"><strong>Research product:</strong> <a href="https://www.austintexas.gov/climate/climate-projections-austin">Climate Projections for Austin (City of Austin)</a>.</p>
+        <p class="research-resource"><strong>Ongoing work:</strong> <a href="projects.html">Projects</a>.</p>
+      </section>
+
+      <section class="research-section" aria-labelledby="mentoring">
+        <h3 id="mentoring">8. Education, Mentoring, and Scientific Leadership</h3>
+        <p>Education and mentoring are integral components of my research philosophy.</p>
+        <p>Throughout my career, I have had the privilege of working with graduate and undergraduate students, postdoctoral researchers, visiting scientists, and early-career faculty from diverse scientific and cultural backgrounds.</p>
+        <p>My mentoring emphasizes fundamental scientific understanding, intellectual curiosity, independent and critical thinking, interdisciplinary collaboration, scientific integrity, and the ability to communicate research effectively.</p>
+        <p>Many former members of my research group have established independent and internationally recognized research programs at universities, national laboratories, government agencies, and other research institutions. Their contributions now extend across hydrology, atmospheric science, Earth system modeling, remote sensing, ecosystem science, artificial intelligence, and water resources.</p>
+        <p>I consider their scientific independence, professional growth, and subsequent contributions to society among the most meaningful outcomes of my career.</p>
+        <p class="research-resource"><strong>Learn more:</strong> <a href="group.html">Research Group</a>.</p>
+      </section>
+
+      <section class="research-section" aria-labelledby="service">
+        <h3 id="service">9. Community Engagement and Service</h3>
+        <p>My commitment to science also includes contributing to the development of broader scientific communities through professional societies, editorial activities, scientific advisory roles, workshops, collaborative research initiatives, and community model development.</p>
+        <p>I have served as a University Corporation for Atmospheric Research (UCAR) Member Representative for The University of Texas at Austin since 2001 and have participated in scientific leadership, advisory, and community-building activities involving universities, national laboratories, and federal agencies.</p>
+        <p>These activities reflect my belief that major scientific advances increasingly require sustained collaboration across disciplines, institutions, generations, and national boundaries.</p>
+        <p class="research-resource"><strong>Learn more:</strong> <a href="cv.html">Curriculum Vitae</a>.</p>
+      </section>
+    </section>
+
+    <section aria-labelledby="looking-ahead">
+      <h2 id="looking-ahead">Looking Ahead</h2>
+      <p>The emerging challenges of climate change, water security, environmental extremes, and societal resilience require a new generation of integrated Earth system science.</p>
+      <p>Building on my previous research, I seek to advance a unified framework connecting physical understanding, community modeling, Earth observations, data assimilation, artificial intelligence, environmental predictability, and stakeholder engagement.</p>
+      <p>My long-term goal remains to understand how the terrestrial Earth system functions, improve our ability to predict its evolution, and translate that knowledge into meaningful benefits for society while preparing future generations of scientists to address these challenges.</p>
+      <p>For additional information, please see my <a href="publications.html">Publications</a> and <a href="projects.html">Projects</a> pages.</p>
+    </section>
+  </main>
 </body>
 </html>
